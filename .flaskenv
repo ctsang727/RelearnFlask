@@ -1,0 +1,2 @@
+FLASK_APP=flaskmegaguide.py
+FLASK_ENV=development
